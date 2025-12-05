@@ -1,0 +1,51 @@
+// Задача 1
+const containsChar = (str, char) => {
+return str.includes(char);
+}
+
+// Задача 2
+const reverse = (str) => {
+return str.split('').reverse().join('');
+}
+
+// Задача 3
+const wordsToRegister = (str) => {
+let result = '';
+for (let i = 0; i < str.length; i++) {
+const char = str[i];
+if (i % 2 === 1) {
+result += char.toUpperCase();
+} else {
+result += char.toLowerCase();
+}
+}
+return result;
+} 
+
+// Задача 4
+const sumOfDigitsInString = (str) => {
+let sum = 0;
+for (let i = 0; i < str.length; i++) {
+const char = str[i];
+if (char >= '0' && char <= '9') }
+sum += Number(char);
+}
+}
+return sum;
+}
+
+// Задача 5
+const checkChars = (str, targetChar, replacementChar) => {
+if (!str.includes(targetChar)) {
+return 'Error';
+} else {
+let result = '';
+for (let i = 0; i < str.length; i++) {
+if (str[i] === targetChar) {
+result += replacementChar;
+} else {
+result += str[i];
+}
+}
+return result;
+}
